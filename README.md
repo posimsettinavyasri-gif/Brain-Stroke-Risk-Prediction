@@ -31,4 +31,4 @@ The dataset contains patient information such as age, gender, BMI, glucose level
 4. Enter patient details to get the stroke risk prediction.
 
 # Author
-Naga Iswarya Muthireddi
+Posimsetti Navyasri
